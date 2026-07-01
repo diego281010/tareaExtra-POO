@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tareaextra.LoginController">
+   <children>
+      <Label text="INICIO DE SESIÓN" />
+      <Label text="Usuario" />
+      <TextField fx:id="username" />
+      <Label layoutX="296.0" layoutY="198.0" text="Password" />
+      <PasswordField fx:id="password" />
+      <Button mnemonicParsing="false" onAction="#ingresar" text="INICIAR SESION" />
+   </children>
+</VBox>
